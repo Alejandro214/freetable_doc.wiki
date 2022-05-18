@@ -1,6 +1,6 @@
 # Entrega 1
 ## Nuevas Funcionalidades
-![Entrega 1](https://user-images.githubusercontent.com/37816351/169157519-027f2232-f52f-4415-ba52-98ffff5010fc.png)
+![Entrega 1](https://user-images.githubusercontent.com/37816351/169158182-c08e80e2-bbc1-40ba-b0cf-3a6c73f49f8f.png)
 
 * Categoria de productos 
 * Filtro para buscar productos
