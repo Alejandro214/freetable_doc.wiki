@@ -1,1 +1,2 @@
-![Stack Tecnologias](https://user-images.githubusercontent.com/37816351/169159903-44f1b111-8ebe-441d-8e71-5030682f161f.jpg)
+![Stack Tecnologias](https://user-images.githubusercontent.com/37816351/169160104-1a80b2af-e2e4-4657-bfeb-d39f6a1bea4f.jpg)
+
