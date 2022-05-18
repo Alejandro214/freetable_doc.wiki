@@ -8,6 +8,8 @@
 ### Funcionalidades Existentes
 * Categoria de Productos
 * Filtro Productos
+# Modificaciones/Mejoras
+Pendiente
 # Casos de uso
 * **Agregar mesas para pedidos** : En la pantalla de inicio el cliente podra cargar una mesa para que puedan realizar los pedidos correspondientes
 * **Eliminar un pedido determinado** : En la mesa actual se podra eliminar un pedido, seleccionando el "Historial de pedidos" de la respectiva mesa se podra eliminar cualquier pedido que seleccione.
