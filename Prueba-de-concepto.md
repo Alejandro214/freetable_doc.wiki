@@ -5,3 +5,6 @@
   * El cliente podra escribir en el buscador el producto que desea y se auto completara el nombre del mismo.  
 * Confirmar el pedido 
   * Una vez que el pedido este completo el cliente seleccionar "confirmar pedido" y el pedido se guardara en la mesa correspondiente.  
+# Casos de uso
+![Prueba de concepto](https://user-images.githubusercontent.com/37816351/169178380-866d974b-3988-4fda-9b5a-253696dab950.png)
+
