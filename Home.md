@@ -12,3 +12,8 @@ FreeTable tiene como objetivo principal brindar una plataforma en la cual un res
 * Java 
 * Spring boot
 * Mysql 
+# Indice 
+* [Entrega 1](https://github.com/Alejandro214/freetable_doc/wiki/Entrega-1)
+* [Entrega 2](https://github.com/Alejandro214/freetable_doc/wiki/Entrega-2)
+* [Prueba de concepto](https://github.com/Alejandro214/freetable_doc/wiki/Prueba-de-concepto)
+* [Stack Tecnologico](https://github.com/Alejandro214/freetable_doc/wiki/Stack-Tecnol%C3%B3gico)
