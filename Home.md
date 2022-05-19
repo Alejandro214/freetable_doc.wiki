@@ -1,6 +1,7 @@
 # ¿Cual fue nuestra motivacion?
+Pediente
 # Nuestro objetivo
-FreeTable tiene como objetivo principal brindar una plataforma en la cual un restaurante  pueda administrar su negocio a traves de la aplicacion.
+FreeTable tiene como objetivo principal brindar una plataforma en la cual un restaurante pueda administrar su negocio de manera simple y sencilla.
 # Repositorios
 * [Back-end](https://github.com/Alejandro214/tpi-restaurant-backend)
 * [Front-end](https://github.com/Alejandro214/tpi-restaurant-frontend)
