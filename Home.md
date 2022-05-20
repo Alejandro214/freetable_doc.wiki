@@ -1,4 +1,6 @@
 # FreeTable
+![favicon](https://user-images.githubusercontent.com/37816351/169423972-06e615ca-e54c-45da-be57-8fcf32cb4b9d.jpg)
+
 # Nuestro objetivo
 FreeTable tiene como objetivo principal brindar una plataforma en la cual un restaurante pueda administrar su negocio de manera simple y sencilla.
 # Repositorios
