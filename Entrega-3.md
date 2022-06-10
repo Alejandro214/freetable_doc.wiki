@@ -14,6 +14,7 @@
 # Modificaciones/Mejoras
 * Las categorias/subcategorias pasaran a estar en la pagina del listado de los productos
 * El filtro de productos pasara a esta en la pagina del listado de productos
+* Ahora las mesas del inicio tiene botones que dirigen al listado de productos o al historial de pedidos 
 # Casos de uso
 
 ![169168761-39235f86-5a61-4ad0-9b32-5a4b48546e81](https://user-images.githubusercontent.com/37816351/172238783-48fc0f51-dcd0-4a01-b54d-0c9e0cf14dd7.png)
