@@ -1,4 +1,4 @@
-# Nuevas funcionalidades
+# Funcionalidades existentes
 * Listar todos los productos 
   * El cliente selecciona una mesa y en eso lo enviara a la una pagina que tiene todos los productos del restaurante.
 * Autocomplete de productos 
