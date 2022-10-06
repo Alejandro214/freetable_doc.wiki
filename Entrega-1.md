@@ -9,6 +9,7 @@
 * Se mejoro la estetica de los productos cargados y confirmados
 
 # Casos de uso
+![Casos_de_uso_2](https://user-images.githubusercontent.com/37816351/194196074-148896fa-4c22-4c36-a157-332e6afb7ee4.png)
 * **Mover mesa**  : En la pagina del Home el usuario podra cambiar la posicion de cualquier mesa que desee. 
 * **Borrar Mesa** : En la misma pagina del Home el usuario podra borrar cualquier mesa que desee. 
 * **Buscar un producto** : En la pagina del listado se podra buscar cualquier producto que se encuentre en el restaurante a traves de la barra de busqueda. 
