@@ -1,5 +1,5 @@
 # Funcionalidades existentes
-* Mover Mesa
+* Mover una Mesa
 * Borrar una Mesa
 * Buscar un producto
 * Agregar un producto 
