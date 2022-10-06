@@ -4,7 +4,7 @@
 * Integracion con Mercado Pago
 * Poder cargar un fondo en la pagina de mesas
 ### Funcionalidades Existentes
-*
+
 # Modificaciones/Mejoras
 Pendiente
 # Casos de uso
