@@ -1,7 +1,7 @@
 # Entrega 2
 ## Nuevas Funcionalidades
 * Modo Oscuro
-* Integracion como Mercado Pago
+* Integracion con Mercado Pago
 * Poder cargar un fondo en la pagina de mesas
 ### Funcionalidades Existentes
 * Categoria de Productos
@@ -11,8 +11,7 @@ Pendiente
 # Casos de uso
 ![Entrega 1](https://user-images.githubusercontent.com/37816351/169168761-39235f86-5a61-4ad0-9b32-5a4b48546e81.png)
 
-* **Agregar mesas para pedidos** : En la pantalla de inicio el cliente podra cargar una mesa para que puedan realizar los pedidos correspondientes
-* **Eliminar un pedido determinado** : En la mesa actual se podra eliminar un pedido, seleccionando el "Historial de pedidos" de la respectiva mesa se podra eliminar cualquier pedido que seleccione.
-* **Sub Categorias de productos**    : En la pagina de categorias se podra buscar los productos que pertenezcan a una sub categoria, por ejemplo al seleccionar la categoria Bebidas en la pagina resultantes se podra seleccionar una subCategoria de bedidas, por ejemplo Gaseosas.
-* **Combos de productos** : En la pagina del listado de productos se podra seleccionar un combo de productos.
-* **Historial de pedidos de una mesa** : En la pagina de productos de una mesa se podra ver el historial de pedido que tiene esta misma, seleccionando "Historial de pedidos" se mostrara una pagina resultante con los pedidos realizados en la mesa hasta el momento  
+* **Modo Oscuro** : Ahora en las diferentes pantallas se encontra un boton que le permitira al usuario cambiar el modo de la aplicacion, a claro o oscuro. 
+* **Integracion con Mercado Pago** : Ahora una vez que el cliente quiere pagar los productos confirmado 
+* **Poder cargar un fondo en la pagina de mesas** : En la pagina se mesas se podra encontrar un boton en la barra de navegacion que permitira al usuario poder cargar un fondo. 
+
