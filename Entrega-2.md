@@ -4,8 +4,7 @@
 * Integracion con Mercado Pago
 * Poder cargar un fondo en la pagina de mesas
 ### Funcionalidades Existentes
-* Categoria de Productos
-* Filtro Productos
+*
 # Modificaciones/Mejoras
 Pendiente
 # Casos de uso
