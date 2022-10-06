@@ -1,10 +1,11 @@
-# Entrega 1
-## Nuevas Funcionalidades
-![Entrega 1](https://user-images.githubusercontent.com/37816351/169164850-0cee2dce-1efc-4ef0-978e-a5a20525d90b.png)
+# Funcionalidades existentes
+* Mover Mesa
+* Borrar una Mesa
+* Buscar un producto
+* Agregar un producto 
 
-* Categoria de productos 
-* Filtro para buscar productos
-
-### Casos de uso
-*  **Categoria de productos** : Desde la pantalla de listado de productos el cliente puede seleccionar la opcion "categorias" para buscar productos de una categoria especifica.
-* **Filtro para buscar productos** : Desde cualquier pantalla de productos el cliente puede realizar una busqueda de cualquier producto o productos, se mostrara una pagina de resultados de la busqueda realizada. 
+# Casos de uso
+* **Mover mesa**  : En la pagina del Home el usuario podra cambiar la posicion de cualquier mesa que desee. 
+* **Borrar Mesa** : En la misma pagina del Home el usuario podra borrar cualquier mesa que desee. 
+* **Buscar un producto** : En la pagina del listado se podra buscar cualquier producto que se encuentre en el restaurante a traves de la barra de busqueda. 
+* **Agregar un producto** : En la misma pagina del listado se podra agregar cualquier producto al pedido actual. 
