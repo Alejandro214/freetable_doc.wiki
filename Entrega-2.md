@@ -10,7 +10,7 @@
 * Agregar un producto 
 
 # Casos de uso
-
+![Casos_de_uso_Entrega_2](https://user-images.githubusercontent.com/37816351/194199521-2bfdef0a-894b-463e-9687-7c772e86da9b.png)
 * **Modo Oscuro** : Ahora en las diferentes pantallas se encontra un boton que le permitira al usuario cambiar el modo de la aplicacion, a claro o oscuro. 
 * **Integracion con Mercado Pago** : Ahora una vez que el cliente quiere pagar el pedido confirmado tendra el boton "Pagar" disponible, cuando el pago se realice el pedido confirmado pasara al historial de pedidos
 * **Poder cargar un fondo en la pagina de mesas** : En la pagina se mesas se podra encontrar un boton en la barra de navegacion que permitira al usuario poder cargar un fondo. 
