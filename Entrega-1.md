@@ -3,6 +3,10 @@
 * Borrar una Mesa
 * Buscar un producto
 * Agregar un producto 
+# Modificaciones/Mejoras
+* Se mejoro la estetica de la paginas
+* Se agrego un total al pedido previo a confirmar
+* Se mejoro la estetica de los productos cargados y confirmados
 
 # Casos de uso
 * **Mover mesa**  : En la pagina del Home el usuario podra cambiar la posicion de cualquier mesa que desee. 
