@@ -1,10 +1,8 @@
 # Entrega 2
 ## Nuevas Funcionalidades
-* Agregar mesas para pedidos
-* Eliminar un pedido determinado
-* Sub Categorias de productos
-* Combos de productos
-* Historial de pedidos de una mesa
+* Modo Oscuro
+* Integracion como Mercado Pago
+* Poder cargar un fondo en la pagina de mesas
 ### Funcionalidades Existentes
 * Categoria de Productos
 * Filtro Productos
