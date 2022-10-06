@@ -4,9 +4,11 @@
 * Integracion con Mercado Pago
 * Poder cargar un fondo en la pagina de mesas
 ### Funcionalidades Existentes
+* Mover Mesa
+* Borrar una Mesa
+* Buscar un producto
+* Agregar un producto 
 
-# Modificaciones/Mejoras
-Pendiente
 # Casos de uso
 
 * **Modo Oscuro** : Ahora en las diferentes pantallas se encontra un boton que le permitira al usuario cambiar el modo de la aplicacion, a claro o oscuro. 
