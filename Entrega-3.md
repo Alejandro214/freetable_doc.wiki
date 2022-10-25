@@ -14,7 +14,7 @@
 
 # Casos de uso
 
-
+![imagen](https://user-images.githubusercontent.com/44150310/197659299-9d5d835d-c0ae-4f9e-8cb1-86528ae0c6f0.png)
 
 * **Modo Oscuro** : Ahora en las diferentes pantallas se encontra un boton que le permitira al usuario cambiar el modo de la aplicacion, a claro o oscuro. 
 * **Integracion con Mercado Pago** : Ahora una vez que el cliente quiere pagar el pedido confirmado tendra el boton "Pagar" disponible, cuando el pago se realice el pedido confirmado pasara al historial de pedidos
