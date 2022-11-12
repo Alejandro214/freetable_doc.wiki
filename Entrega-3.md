@@ -2,7 +2,8 @@
 ## Nuevas Funcionalidades
 * Posibilidad de unificar mesas
 * Funcionalidad de estados de mesa
-* Buscar mesa por pedido
+* Modificar la cantidad de mesas
+* Filtro Historial de pedidos por fechas
 ### Funcionalidades Existentes
 * Mover Mesa
 * Borrar una Mesa
@@ -25,5 +26,7 @@
 * **Agregar un producto** : En la misma pagina del listado se podra agregar cualquier producto al pedido actual. 
 * **Posibilidad de unificar mesas** : Ahora se podra unificar dos mesas, al unificar las mesas, los pedidos historicos de la misma se juntan y tambien sus pedidos confirmados
 * **Funcionalidad de estados de mesa** : Los estados de las mesas van a determinar si se puede pedir un pedido, si la mesa se puede usar etc
-* **Buscar mesa por pedido** : Ahora desde el home, se va a poder buscar que mesa hizo un determinado pedido de un producto, esto se implementa para distinguir a que mesa le corresponde dicho producto por si hay muchos pedidos
+* **Modificar la cantidad de mesas** : Ahora el usuario puede eligir la cantidad de mesas que quiere en el home. 
+* **Filtro Historial de pedidos por fechas** : Ahora el usuario podra filtrar los pedidos de una mesa por fechas 
+
 
