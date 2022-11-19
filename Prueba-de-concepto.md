@@ -4,8 +4,8 @@
 * Buscar un producto
 * Agregar un producto 
 # Casos de uso
+![Diagrama_Casos_de_uso_POCV3](https://user-images.githubusercontent.com/37816351/202833492-9568fe75-c9cd-4021-9a76-0f2053d8158e.png)
 
-![Diagrama_Casos_de_uso_POC](https://user-images.githubusercontent.com/44150310/202833171-7faa9579-afed-4eb2-b9d5-f060b740acc0.png)
 
 * **Mover mesa**  : En la pagina del Home el usuario podra cambiar la posicion de cualquier mesa que desee. 
 * **Borrar Mesa** : En la misma pagina del Home el usuario podra borrar cualquier mesa que desee. 
