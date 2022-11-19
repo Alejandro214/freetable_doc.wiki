@@ -14,8 +14,8 @@
 * Poder cargar un fondo en la pagina de mesas
 
 # Casos de uso
+![Diagrama_Casos_de_uso_ENTREGA3](https://user-images.githubusercontent.com/37816351/202852164-a44a194a-6f50-4981-b3eb-45550a6dffca.png)
 
-![Casos_de_uso_Entrega_3](https://user-images.githubusercontent.com/44150310/201452925-f3c94a17-2a9d-4bc1-832e-a02cc9535aab.png)
 
 * **Integracion con Mercado Pago** : Ahora una vez que el cliente quiere pagar el pedido confirmado tendra el boton "Pagar" disponible, cuando el pago se realice el pedido confirmado pasara al historial de pedidos
 * **Poder cargar un fondo en la pagina de mesas** : En la pagina se mesas se podra encontrar un boton en la barra de navegacion que permitira al usuario poder cargar un fondo. 
