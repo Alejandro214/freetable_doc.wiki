@@ -1,9 +1,4 @@
-# Entrega 3
-## Nuevas Funcionalidades
-* Posibilidad de unificar mesas
-* Funcionalidad de estados de mesa
-* Modificar la cantidad de mesas
-* Filtro Historial de pedidos por fechas
+# Entrega 4
 ### Funcionalidades Existentes
 * Mover Mesa
 * Borrar una Mesa
@@ -12,6 +7,10 @@
 * Modo Oscuro
 * Integracion con Mercado Pago
 * Poder cargar un fondo en la pagina de mesas
+* Posibilidad de unificar mesas
+* Funcionalidad de estados de mesa
+* Modificar la cantidad de mesas
+* Filtro Historial de pedidos por fechas
 
 # Casos de uso
 ![Diagrama_Casos_de_uso_ENTREGA4](https://user-images.githubusercontent.com/37816351/202852830-d5c36222-d419-42db-aef0-46aff29c435f.png)
