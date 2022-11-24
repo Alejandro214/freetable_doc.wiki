@@ -7,7 +7,7 @@
 * Confirmar Pedidos
 
 # Casos de uso
-![Diagrama_Casos_de_uso_POCV3](https://user-images.githubusercontent.com/37816351/202833492-9568fe75-c9cd-4021-9a76-0f2053d8158e.png)
+![Diagrama_Casos_de_uso_ENTREGA1V2](https://user-images.githubusercontent.com/37816351/203861452-6552fd30-8f44-45a9-88ef-b613f1147f1b.png)
 
 * **Mover Mesas**  : En la página del Home, admin podrá cambiar la posición de cualquier mesa que desee entre los espacios disponibles.
 * **Borrar Mesas** : En la misma página del Home, admin podrá borrar cualquier mesa que desee.
