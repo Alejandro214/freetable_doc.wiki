@@ -9,7 +9,7 @@
 * Se mejoro la estetica de los productos cargados y confirmados
 
 # Casos de uso
-![Diagrama_Casos_de_uso_ENTREGA1](https://user-images.githubusercontent.com/37816351/202833507-08795a0c-d698-4b3c-88ef-10e29b7a0878.png)
+![Diagrama_Casos_de_uso_ENTREGA1V2](https://user-images.githubusercontent.com/37816351/203855971-669d1445-4c5f-4ee7-b667-5b675c9bd672.png)
 
 * **Mover mesa**  : En la pagina del Home el usuario podra cambiar la posicion de cualquier mesa que desee. 
 * **Borrar Mesa** : En la misma pagina del Home el usuario podra borrar cualquier mesa que desee. 
