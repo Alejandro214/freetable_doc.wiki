@@ -13,7 +13,7 @@
 * Filtrar por Fechas
 
 # Casos de uso
-![Diagrama_Casos_de_uso_ENTREGA4](https://user-images.githubusercontent.com/37816351/202852830-d5c36222-d419-42db-aef0-46aff29c435f.png)
+![Diagrama_Casos_de_uso_ENTREGA4V2](https://user-images.githubusercontent.com/37816351/203861227-71b19706-4e5c-4609-bfd5-5c69ec7a4a2f.png)
 
 * **Pagar con Mercado Pago** : Una vez que el cliente quiere pagar el pedido confirmado tendra el boton "Pagar" disponible, cuando el pago se realice el pedido confirmado pasara al historial de pedidos
 * **Cambiar fondo** : En la página de mesas se podra encontrar un botón en la barra de navegacion que permitirá al usuario o al admin poder cargar un fondo que se asociará a su cuenta.
