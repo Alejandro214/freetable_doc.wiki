@@ -11,7 +11,11 @@
 # Casos de uso
 ![Diagrama_Casos_de_uso_ENTREGA1V2](https://user-images.githubusercontent.com/37816351/203855971-669d1445-4c5f-4ee7-b667-5b675c9bd672.png)
 
-* **Mover mesa**  : En la pagina del Home el usuario podra cambiar la posicion de cualquier mesa que desee. 
-* **Borrar Mesa** : En la misma pagina del Home el usuario podra borrar cualquier mesa que desee. 
-* **Buscar un producto** : En la pagina del listado se podra buscar cualquier producto que se encuentre en el restaurante a traves de la barra de busqueda. 
-* **Agregar un producto** : En la misma pagina del listado se podra agregar cualquier producto al pedido actual. 
+* **Registrarse y Loguearse** : Tanto un Usuario como un Administrador pueden registrarse y loguearse a la página.
+* **Agregar Mesas** : En la misma página del Home, admin podrá agregar cualquier mesa que desee en los espacios disponibles.
+* **Borrar Mesas** : En la misma página del Home, admin podrá borrar cualquier mesa que desee.
+* **Mover Mesas**  : En la página del Home, admin podrá cambiar la posición de cualquier mesa que desee entre los espacios disponibles.
+* **Buscar Productos** : En la página del Listado tanto admin como un usuario podrán buscar cualquier producto que se encuentre en el restaurante a traves de la barra de busqueda.
+* **Agregar Productos** : En la misma página del Listado tanto admin como un usuario podrán agregar cualquier producto al pedido actual.
+* **Confirmar Pedidos** : En la misma página del Listado tanto admin como un usuario podrán confirmar los productos agregados al pedido actual.
+
