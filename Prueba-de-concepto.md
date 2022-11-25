@@ -7,7 +7,7 @@
 * Confirmar Pedidos
 
 # Casos de uso
-![Diagrama_Casos_de_uso_ENTREGA1V2](https://user-images.githubusercontent.com/37816351/203861452-6552fd30-8f44-45a9-88ef-b613f1147f1b.png)
+![Diagrama_Casos_de_uso_ENTREGA1V2](https://user-images.githubusercontent.com/37816351/204056038-8c2455ce-e2df-48a7-ba13-e39ce49b0d5b.png)
 
 * **Registrarse y Loguearse** : Tanto un Usuario como un Administrador pueden registrarse y loguearse a la página.
 * **Agregar Mesas** : En la misma página del Home, admin podrá agregar cualquier mesa que desee en los espacios disponibles.
