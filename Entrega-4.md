@@ -15,13 +15,17 @@
 # Casos de uso
 ![Diagrama_Casos_de_uso_ENTREGA4V2](https://user-images.githubusercontent.com/37816351/203861227-71b19706-4e5c-4609-bfd5-5c69ec7a4a2f.png)
 
-* **Pagar con Mercado Pago** : Una vez que el cliente quiere pagar el pedido confirmado tendra el boton "Pagar" disponible, cuando el pago se realice el pedido confirmado pasara al historial de pedidos
-* **Cambiar fondo** : En la página de mesas se podra encontrar un botón en la barra de navegacion que permitirá al usuario o al admin poder cargar un fondo que se asociará a su cuenta.
-* **Mover Mesas**  : En la página del Home, admin podrá cambiar la posición de cualquier mesa que desee entre los espacios disponibles.
+* **Posibilidad de unificar mesas** : Se pueden unificar dos mesas. Al hacerlo, los pedidos históricos de la misma se juntan y también sus pedidos confirmados.
+* **Funcionalidad de estados de mesa** : Los estados de las mesas van a determinar funcionalidades disponibles de las mismas. Por ejemplo: si se puede realizar un pedido, si la mesa se puede usar, si está ocupada (con un pedido confirmado), etc.
+* **Modificar la cantidad de mesas** : El administrador puede eligir la cantidad de mesas que quiere disponibles en Home.
+* **Filtro Historial de pedidos por fechas** : El usuario o un administrador pueden filtrar los pedidos en el historial de una mesa por un rango de fechas dado.
+* **Modo Oscuro** : En las diferentes pantallas se encontra un boton que le permitira tanto al usuario como a un admin pasar de modo claro a oscuro y viceversa.
+* **Integracion con Mercado Pago** : Una vez que el cliente quiere pagar el pedido confirmado se tendra disponible el boton "Pagar". Cuando el pago se realice el pedido confirmado pasara al historial de pedidos.
+* **Poder cargar un fondo en la pagina de mesas** : En la pagina se mesas se podra encontrar un boton(input) en la barra de navegacion que permitira al usuario poder cargar un archivo de imagen desde su dispositivo.
+* **Registrarse y Loguearse** : Tanto un Usuario como un Administrador pueden registrarse y loguearse a la página.
+* **Agregar Mesas** : En la misma página del Home, admin podrá agregar cualquier mesa que desee en los espacios disponibles.
 * **Borrar Mesas** : En la misma página del Home, admin podrá borrar cualquier mesa que desee.
-* **Buscar Productos** : En la página del Listado, tanto admin como un usuario podrán buscar cualquier producto que se encuentre en el restaurante a traves de la barra de busqueda. 
-* **Agregar Productos** : En la misma página del Listado, tanto admin como un usuario podrán agregar cualquier producto al pedido actual. 
-* **Unificar Mesas** : En Home, tanto admin como un usuario tienen la posibilidad de unificar dos mesas, al unificar las mesas, los pedidos historicos de la misma se juntan y tambien sus pedidos confirmados.
-* **Cambiar Estados de Mesas** : En Home, tanto el usuario como admin pueden modificar los estados de las mesas. Estos estados van a determinar si se puede realizar un pedido, si la mesa se puede usar o no, entre otras funcionalidades.
-* **Modificar Cantidad de Mesas** : En Home, admin puede eligir la cantidad de mesas libres que desea tener disponibles. 
-* **Filtrar por Fechas** : En el Historial, tanto el usuario como admin pueden filtrar los pedidos por las fechas que deseen.
+* **Mover Mesas**  : En la página del Home, admin podrá cambiar la posición de cualquier mesa que desee entre los espacios disponibles.
+* **Buscar Productos** : En la página del Listado tanto admin como un usuario podrán buscar cualquier producto que se encuentre en el restaurante a traves de la barra de busqueda.
+* **Agregar Productos** : En la misma página del Listado tanto admin como un usuario podrán agregar cualquier producto al pedido actual.
+* **Confirmar Pedidos** : En la misma página del Listado tanto admin como un usuario podrán confirmar los productos agregados al pedido actual.
