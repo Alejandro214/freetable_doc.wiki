@@ -9,7 +9,8 @@
 * Se mejoro la estetica de los productos cargados y confirmados
 
 # Casos de uso
-![Diagrama_Casos_de_uso_ENTREGA1V2](https://user-images.githubusercontent.com/37816351/203855971-669d1445-4c5f-4ee7-b667-5b675c9bd672.png)
+![Diagrama_Casos_de_uso_ENTREGA1V2](https://user-images.githubusercontent.com/37816351/204056066-a2cebc9a-cfe3-4e4a-b10d-e9bae7c649af.png)
+
 
 * **Registrarse y Loguearse** : Tanto un Usuario como un Administrador pueden registrarse y loguearse a la página.
 * **Agregar Mesas** : En la misma página del Home, admin podrá agregar cualquier mesa que desee en los espacios disponibles.
