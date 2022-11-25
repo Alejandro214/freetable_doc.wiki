@@ -10,8 +10,8 @@
 * Agregar un producto 
 
 # Casos de uso
+![Diagrama_Casos_de_uso_ENTREGA2V2](https://user-images.githubusercontent.com/37816351/204056197-9c5937b0-9970-4667-aab5-e5f655ab68f3.png)
 
-![Diagrama_Casos_de_uso_ENTREGA2V2](https://user-images.githubusercontent.com/37816351/203857693-54d400b4-f356-4d0f-9a47-80472d173b7f.png)
 
 * **Modo Oscuro** : En las diferentes pantallas se encontra un boton que le permitira tanto al usuario como a un admin pasar de modo claro a oscuro y viceversa.
 * **Integracion con Mercado Pago** : Una vez que el cliente quiere pagar el pedido confirmado se tendra disponible el boton "Pagar". Cuando el pago se realice el pedido confirmado pasara al historial de pedidos.
