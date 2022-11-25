@@ -14,7 +14,8 @@
 * Poder cargar un fondo en la pagina de mesas
 
 # Casos de uso
-![Diagrama_Casos_de_uso_ENTREGA3V2](https://user-images.githubusercontent.com/37816351/203860508-fa4ea2a7-f057-405a-b829-6f681e74a9cd.png)
+![Diagrama_Casos_de_uso_ENTREGA3V2](https://user-images.githubusercontent.com/37816351/204056370-b450b6a3-8d68-4a41-88bb-722fe48c5ef2.png)
+
 
 * **Posibilidad de unificar mesas** : Se pueden unificar dos mesas. Al hacerlo, los pedidos históricos de la misma se juntan y también sus pedidos confirmados.
 * **Funcionalidad de estados de mesa** : Los estados de las mesas van a determinar funcionalidades disponibles de las mismas. Por ejemplo: si se puede realizar un pedido, si la mesa se puede usar, si está ocupada (con un pedido confirmado), etc.
